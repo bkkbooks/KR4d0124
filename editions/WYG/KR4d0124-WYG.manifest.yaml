@@ -45,55 +45,133 @@ assets:
   - {seq: 11, role: markers, filename: assets/KR4d0124_011-WYG.markers.yaml, hash: 'sha256:2e026cc80fefbe2efc110a3207c09a852c36c5d1b857d2299d95f0c13ca7dc05'}
   - {seq: 12, role: markers, filename: assets/KR4d0124_012-WYG.markers.yaml, hash: 'sha256:525e9605280eabdc93bd1fd28834366bbc388b088818609cf45f8eb97884577a'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR4d0124_WYG_000-1a, span: [body, 0, 454]}
+- ref:
+    seq: 0
+    marker_id: KR4d0124_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 454
   label: 提要
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR4d0124_WYG_001-1a, span: [body, 0, 5228]}
+- ref:
+    seq: 1
+    marker_id: KR4d0124_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 5228
   label: 卷一
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR4d0124_WYG_002-1a, span: [body, 0, 5074]}
+- ref:
+    seq: 2
+    marker_id: KR4d0124_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 5074
   label: 卷二
   type: section
   level: 1
-- ref: {seq: 3, marker_id: KR4d0124_WYG_003-1a, span: [body, 0, 5029]}
+- ref:
+    seq: 3
+    marker_id: KR4d0124_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 5029
   label: 卷三
   type: section
   level: 1
-- ref: {seq: 4, marker_id: KR4d0124_WYG_004-1a, span: [body, 0, 5723]}
+- ref:
+    seq: 4
+    marker_id: KR4d0124_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 5723
   label: 卷四
   type: section
   level: 1
-- ref: {seq: 5, marker_id: KR4d0124_WYG_005-1a, span: [body, 0, 3810]}
+- ref:
+    seq: 5
+    marker_id: KR4d0124_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 3810
   label: 卷五
   type: section
   level: 1
-- ref: {seq: 6, marker_id: KR4d0124_WYG_006-1a, span: [body, 0, 5311]}
+- ref:
+    seq: 6
+    marker_id: KR4d0124_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 5311
   label: 卷六
   type: section
   level: 1
-- ref: {seq: 7, marker_id: KR4d0124_WYG_007-1a, span: [body, 0, 4818]}
+- ref:
+    seq: 7
+    marker_id: KR4d0124_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 4818
   label: 卷七
   type: section
   level: 1
-- ref: {seq: 8, marker_id: KR4d0124_WYG_008-1a, span: [body, 0, 4055]}
+- ref:
+    seq: 8
+    marker_id: KR4d0124_WYG_008-1a
+    span:
+    - body
+    - 0
+    - 4055
   label: 卷八
   type: section
   level: 1
-- ref: {seq: 9, marker_id: KR4d0124_WYG_009-1a, span: [body, 0, 6695]}
+- ref:
+    seq: 9
+    marker_id: KR4d0124_WYG_009-1a
+    span:
+    - body
+    - 0
+    - 6695
   label: 卷九
   type: section
   level: 1
-- ref: {seq: 10, marker_id: KR4d0124_WYG_010-1a, span: [body, 0, 3498]}
+- ref:
+    seq: 10
+    marker_id: KR4d0124_WYG_010-1a
+    span:
+    - body
+    - 0
+    - 3498
   label: 卷十
   type: section
   level: 1
-- ref: {seq: 11, marker_id: KR4d0124_WYG_011-1a, span: [body, 0, 5445]}
+- ref:
+    seq: 11
+    marker_id: KR4d0124_WYG_011-1a
+    span:
+    - body
+    - 0
+    - 5445
   label: 卷十一
   type: section
   level: 1
-- ref: {seq: 12, marker_id: KR4d0124_WYG_012-1a, span: [body, 0, 5200]}
+- ref:
+    seq: 12
+    marker_id: KR4d0124_WYG_012-1a
+    span:
+    - body
+    - 0
+    - 5200
   label: 卷十二
   type: section
   level: 1
